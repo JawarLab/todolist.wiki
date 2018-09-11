@@ -5,4 +5,4 @@
 5. [Dependencias de Ruby](https://github.com/rbenv/ruby-build/wiki#suggested-build-environment)
 3. Ruby. [Instalar con asdf](https://github.com/asdf-vm/asdf#manage-versions) `asdf install ruby <version>`
 4. Rails.
-5. Bundler.
+5. [Bundler](https://bundler.io/#getting-started)
